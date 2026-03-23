@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>icon/iA_writer.png</file>
+        <file>icon/icon.ico</file>
+    </qresource>
+</RCC>
